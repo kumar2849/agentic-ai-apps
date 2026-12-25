@@ -44,6 +44,11 @@ four ideas, and DeskPilot implements each in a few hundred readable lines:
 
 ## How it works
 
+![DeskPilot architecture: look, think, safety gate, act, screen check and verify, with the numbers from one real run](docs/architecture.png)
+
+<details>
+<summary>The same loop as a Mermaid diagram (editable)</summary>
+
 ```mermaid
 flowchart LR
     V[Voice: push to talk<br/>faster-whisper, local] --> T[Task]
@@ -65,6 +70,8 @@ flowchart LR
     M -->|done| D[Verify on a fresh look] --> E[Done]
     X[You move the mouse / Esc Esc] -.pause / stop.-> A
 ```
+
+</details>
 
 Each turn:
 
