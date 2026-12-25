@@ -1,5 +1,10 @@
 # Agentic AI Apps
 
+[![CI](https://github.com/kumar2849/agentic-ai-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/kumar2849/agentic-ai-apps/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![GitHub stars](https://img.shields.io/github/stars/kumar2849/agentic-ai-apps?style=social)](https://github.com/kumar2849/agentic-ai-apps/stargazers)
+
 Working agent projects you can run, read, and rebuild yourself.
 
 Each project here takes one idea that is moving the field right now, such as a computer-use agent, a voice loop or a

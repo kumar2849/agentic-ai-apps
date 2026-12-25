@@ -1,0 +1,6 @@
+# Lint settings for the repo's own scripts. Each project keeps its own [tool.ruff] in its pyproject.toml.
+line-length = 120
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "I", "UP", "B"]

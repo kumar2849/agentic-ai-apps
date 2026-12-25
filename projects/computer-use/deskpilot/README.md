@@ -1,5 +1,9 @@
 ﻿# DeskPilot
 
+[![CI](https://github.com/kumar2849/agentic-ai-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/kumar2849/agentic-ai-apps/actions/workflows/ci.yml)
+[![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6.svg)](#limits)
+[![Models: any OpenAI-compatible](https://img.shields.io/badge/models-Ollama%20%7C%20NIM%20%7C%20OpenAI-555.svg)](#models)
+
 **A voice-and-screen agent that operates your desktop.** Say or type a task; DeskPilot reads the screen through the
 OS accessibility tree, asks any OpenAI-compatible model for a plan, and runs each command **while the model is
 still writing the next one**. Every command passes a safety gate first, and the moment you touch the mouse, the

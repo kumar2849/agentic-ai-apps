@@ -1,0 +1,38 @@
+name: Project idea
+description: Propose an agent project for the catalogue.
+labels: [project-idea]
+body:
+  - type: input
+    id: idea
+    attributes:
+      label: The idea in one line
+      placeholder: A browser agent that reads pages as an accessibility tree instead of screenshots
+    validations:
+      required: true
+  - type: textarea
+    id: why-now
+    attributes:
+      label: Why it matters now
+      description: The paper, repo or release that makes this worth building. Links please.
+    validations:
+      required: true
+  - type: textarea
+    id: number
+    attributes:
+      label: The number it should report
+      description: Every project measures something (latency, accuracy, cost). What would this one measure, and how?
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [computer-use, voice, rag, coding, multi-agent, mcp, other]
+    validations:
+      required: true
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Building it
+      options:
+        - label: I would like to build it myself (see CONTRIBUTING.md)
