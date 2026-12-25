@@ -1,4 +1,4 @@
-﻿# DeskPilot
+# DeskPilot
 
 [![CI](https://github.com/kumar2849/agentic-ai-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/kumar2849/agentic-ai-apps/actions/workflows/ci.yml)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6.svg)](#limits)
@@ -8,6 +8,13 @@
 OS accessibility tree, asks any OpenAI-compatible model for a plan, and runs each command **while the model is
 still writing the next one**. Every command passes a safety gate first, and the moment you touch the mouse, the
 agent pauses.
+
+![DeskPilot doing 12 x 7 in Calculator: the model writes a command, the agent checks it, clicks, and looks again](docs/how-it-works.gif)
+
+**[Watch the full explainer (93 s, MP4)](https://github.com/kumar2849/agentic-ai-apps/releases/download/deskpilot-v0.2.0/deskpilot-explainer.mp4)**:
+one real run, slowed down so you can follow it. What the agent sees, what the model gets, why each click is allowed,
+and how it checks "done" before it believes it. The video was rendered in code from that run's `--record` frames and
+trace; every number in it is measured, and no video model was used.
 
 ```text
 > deskpilot run "Open Notepad and type this line: Hello from DeskPilot"
