@@ -11,6 +11,9 @@ from ..commands import Command
 from ..types import Observation
 
 URL_PREFIXES = ("http://", "https://", "www.")
+# `type <id>` clicks the element first. On these roles that click presses something (a Calculator digit, a tab,
+# a menu), so the typed text lands somewhere the model did not mean. Refuse and say what to write instead.
+NO_TEXT_ROLES = {"Button", "SplitButton", "CheckBox", "RadioButton", "MenuItem", "TabItem", "Hyperlink", "Slider"}
 
 
 class ExecutionError(RuntimeError):
@@ -27,6 +30,10 @@ def target_point(cmd: Command, obs: Observation) -> tuple[int, int]:
         el = obs.element(cmd.target)
         if el is None:
             raise ExecutionError(f"element {cmd.target} is not on screen")
+        if cmd.verb == "type" and el.role in NO_TEXT_ROLES:
+            raise ExecutionError(f"element {el.id} is a {el.role} ({el.name!r}), which does not take text. "
+                                 f"To press it, click {el.id}. To type into the window, write type \"text\" "
+                                 f"with no id")
         return el.center
     if cmd.x is not None and cmd.y is not None:
         return round(cmd.x * obs.scale), round(cmd.y * obs.scale)

@@ -105,11 +105,15 @@ def cmd_run(args) -> int:
         return input("  answer (empty to stop): ").strip()
 
     model, perceiver, executor, override, vision = _build(args, settings)
-    trace = Trace(Path(settings.runs_dir))
+    trace = Trace(Path(args.record or settings.runs_dir))
+    recorder = None
+    if args.record:
+        from .record import Recorder
+        recorder = Recorder(Path(args.record), trace.now_ms, perceiver.screen.grab)
     agent = Agent(model, perceiver, executor, SafetyGate(args.confirm or settings.confirm, args.allow_shell),
                   confirm=_confirm, ask=ask, override=override, refocus=winapi.focus, trace=trace, vision=vision,
                   max_steps=args.max_steps or settings.max_steps,
-                  max_turns=args.turns or (1 if args.dry_run else 40), on_event=_print_event)
+                  max_turns=args.turns or (1 if args.dry_run else 40), on_event=_print_event, recorder=recorder)
     print(f"deskpilot {__version__}: model {model.model} at {model.base_url}; vision {'on' if vision else 'off'}; "
           f"{'DRY RUN' if args.dry_run else 'move the mouse to pause, Esc Esc to stop'}")
     if not args.here:
@@ -121,9 +125,13 @@ def cmd_run(args) -> int:
         return 130
     finally:
         override.stop()
+        if recorder:
+            recorder.close()
     print("\n" + trace.summary())
     if trace.path:
         print(f"trace: {trace.path}")
+    if recorder:
+        print(f"frames: {recorder.count} in {args.record} (the working window only)")
     if args.dry_run:
         return 0 if result.status in {"done", "turn_limit"} else 1
     return 0 if result.ok else 1
@@ -257,6 +265,8 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--turns", type=int)
     r.add_argument("--no-vision", action="store_true", help="send the element list only (text models)")
     r.add_argument("--here", action="store_true", help="work in the current window, not the one behind the terminal")
+    r.add_argument("--record", metavar="DIR",
+                   help="save each frame the agent saw (the working window only) and the trace into DIR")
     r.set_defaults(fn=cmd_run)
 
     e = sub.add_parser("elements", help="print what the agent sees now")

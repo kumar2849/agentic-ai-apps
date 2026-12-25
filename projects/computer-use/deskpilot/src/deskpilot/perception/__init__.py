@@ -14,11 +14,12 @@ class Perceiver:
     def __init__(self, screen: Screen, elements: Elements, vision: bool = True, image_width: int = 1280) -> None:
         self.screen, self.elements, self.vision, self.image_width = screen, elements, vision, image_width
         self.gate = ChangeGate()
+        self.last_image = None                        # the latest full-resolution capture (for --record)
 
     def observe(self) -> Observation:
         t = {}
         s = time.perf_counter()
-        img = self.screen.grab()
+        img = self.last_image = self.screen.grab()
         t["capture"] = (time.perf_counter() - s) * 1000
         s = time.perf_counter()
         window, elements = self.elements.read()
@@ -36,7 +37,8 @@ class Perceiver:
         return self.gate.settle(self.screen, max_s=max_s)
 
     def screen_changed(self) -> bool:
-        return self.gate.changed(self.screen.grab())
+        self.last_image = self.screen.grab()
+        return self.gate.changed(self.last_image)
 
 
 __all__ = ["ChangeGate", "Elements", "MssScreen", "NoElements", "Perceiver", "Screen", "WindowsUIA",

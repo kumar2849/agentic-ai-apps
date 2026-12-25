@@ -32,7 +32,7 @@ four ideas, and DeskPilot implements each in a few hundred readable lines:
 |---|---|---|
 | **Accessibility tree + set-of-marks** | Models are bad at guessing pixel coordinates. Real buttons with names and rectangles turn "where is Save?" into `click 12`. Even a text-only model can drive the desktop. | [`perception/`](src/deskpilot/perception) |
 | **A tiny line-based command language** | Each line is a complete, checkable action, so it can run the moment its newline arrives. | [`commands.py`](src/deskpilot/commands.py) |
-| **Streaming execution + stale-plan guard** | The first click happens while the model is still writing. If the screen changes, the next element command is skipped, because its id may now point at something else. | [`agent.py`](src/deskpilot/agent.py) |
+| **Streaming execution + stale-plan guard** | The first click happens while the model is still writing. If the screen changes, the elements are read again (~35 ms) and the plan goes on only while each id still means the same control; otherwise the agent looks again. | [`agent.py`](src/deskpilot/agent.py) |
 | **Deterministic safety gate + user override** | Risky actions need a yes; secrets and password fields are never typed. Move the mouse to pause; press Esc twice to stop. | [`safety.py`](src/deskpilot/safety.py), [`act/override.py`](src/deskpilot/act/override.py) |
 
 ## How it works
@@ -51,7 +51,9 @@ flowchart LR
         G -->|block| F[Feedback to model]
         A --> C{Screen changed?}
         C -->|no| M
-        C -->|yes: ids may be stale| O
+        C -->|yes| R{Same control<br/>behind the next id?}
+        R -->|yes| M
+        R -->|no: ids are stale| O
     end
     M -->|done| D[Verify on a fresh look] --> E[Done]
     X[You move the mouse / Esc Esc] -.pause / stop.-> A
@@ -102,7 +104,8 @@ deskpilot run --voice             # push to talk
 
 Run the agent from a terminal. It starts in the window you used before the terminal (`--here` keeps it in the
 terminal's window). Every run writes a JSONL trace to `runs/`: what the agent saw, what the model said, and each
-action and its timing.
+action and its timing. `--record DIR` also keeps every frame the agent saw, cropped to the window it works in (never
+the rest of the desktop), with the element boxes, on the trace's clock. That is how the explainer video was made.
 
 ### Models
 
@@ -166,6 +169,8 @@ The gate is plain code, not a model, so it is fast and predictable. Read it in
 - `open "app"` uses the Windows Start search, so the app's display name must match your Windows language.
 - Small local models misread busy screens. The guard rails (verified done, stale-plan guard, feedback on errors)
   catch many mistakes, but they cannot make a weak model smart. Use `--dry-run` to see a plan before trusting it.
+  Measured on "In Calculator, compute 12 times 7": `gemma4:e4b` clicked One for "12" and never got 84 in 12
+  actions; `gemma4:26b` (also local) did it in one turn of 5 clicks plus a verifying look.
 - Some apps expose little to accessibility (games, canvas apps, some Electron apps until a screen reader is
   detected). There, the screenshot and `click_xy` are the fallback.
 

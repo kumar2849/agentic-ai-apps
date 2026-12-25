@@ -36,6 +36,26 @@ def window_title(hwnd: int) -> str:
     return buf.value
 
 
+def window_rect(hwnd: int) -> tuple[int, int, int, int] | None:
+    """The window's visible rectangle in physical pixels (left, top, right, bottom), or None.
+
+    GetWindowRect includes the invisible resize border Windows 10/11 draws around a window, so ask DWM for the
+    visible frame first.
+    """
+    if not IS_WINDOWS or not hwnd:
+        return None
+    rect = (ctypes.c_long * 4)()
+    dwmwa_extended_frame_bounds = 9
+    try:
+        hr = ctypes.windll.dwmapi.DwmGetWindowAttribute(hwnd, dwmwa_extended_frame_bounds, ctypes.byref(rect), 16)
+    except (AttributeError, OSError):
+        hr = 1
+    if hr != 0 and not ctypes.windll.user32.GetWindowRect(hwnd, ctypes.byref(rect)):
+        return None
+    left, top, right, bottom = rect
+    return (left, top, right, bottom) if right > left and bottom > top else None
+
+
 def focus(hwnd: int) -> bool:
     """Bring a window back to the front (after a confirm box or a question in the terminal)."""
     if not IS_WINDOWS or not hwnd:

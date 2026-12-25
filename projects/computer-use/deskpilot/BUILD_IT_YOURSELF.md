@@ -213,8 +213,11 @@ real.
      the target window.
    - Execute it, and append the result to the history.
    - Wait 150 ms and check the change gate.
-   - **Stale-plan guard:** if the screen changed, do not run the next command that names an element or a pixel.
-     Its id may now mean something else. End the turn and observe again. Keys and typing can still run.
+   - **Stale-plan guard:** if the screen changed, read the elements again before the next command that names an
+     element. Run it only if that id still has the same role, name and rectangle; otherwise end the turn and
+     observe again. Pixel commands always re-plan. Keys and typing without an id can still run.
+     The first version re-planned on any change. In Calculator every digit changes the display, so it ran one
+     click per turn and the model lost count. Comparing the element costs ~35 ms; a model turn costs a second.
 4. **Verified done:** a `done` that arrives after actions in the same reply becomes feedback ("look at the screen
    now; if complete, reply done again").
 5. **Stuck detection:** four turns in a row without an action ends the run.
