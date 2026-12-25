@@ -32,6 +32,7 @@ class ChangeGate:
         self.threshold = threshold          # mean absolute difference, 0-255 scale
         self.size = size
         self._last: Image.Image | None = None
+        self.last_diff: float | None = None  # the last change score, for the trace
 
     def thumb(self, img: Image.Image) -> Image.Image:
         return img.convert("L").resize(self.size, Image.BILINEAR)
@@ -41,7 +42,8 @@ class ChangeGate:
 
     def changed(self, img: Image.Image) -> bool:
         t = self.thumb(img)
-        moved = self._last is None or self.difference(t, self._last) > self.threshold
+        self.last_diff = None if self._last is None else self.difference(t, self._last)
+        moved = self.last_diff is None or self.last_diff > self.threshold
         self._last = t
         return moved
 

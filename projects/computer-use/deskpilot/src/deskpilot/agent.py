@@ -165,6 +165,9 @@ class Agent:
                     time.sleep(self.post_action_s)
                     if not dirty:
                         dirty, fresh = self.perceiver.screen_changed(), self.perceiver.last_image
+                        diff = getattr(self.perceiver.gate, "last_diff", None)
+                        self.trace.event("screen", command=cmd.raw, changed=dirty,
+                                         diff=None if diff is None else round(diff, 2))
                 self.recorder.acted(cmd.raw, fresh, self.turn)
         except ModelError as e:
             return _Turn("error", str(e), acted)

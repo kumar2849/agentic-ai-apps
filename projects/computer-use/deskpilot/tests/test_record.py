@@ -58,3 +58,10 @@ def test_frames_and_streamed_lines_share_the_trace_clock(tmp_path):
     assert [e["text"] for e in lines] == ["click 1", 'done "ok"']
     action = next(r for r in rows if r["kind"] == "action")
     assert lines[0]["t_ms"] <= action["t_ms"]                  # the line arrived, then the click, then its frame
+
+
+def test_each_action_logs_its_screen_change_score(tmp_path):
+    _, _, trace = run(tmp_path, ["click 1\nkey ctrl+s", 'done "ok"'])
+    scores = [e for e in trace.events if e["kind"] == "screen"]
+    assert [e["command"] for e in scores] == ["click 1", "key ctrl+s"]
+    assert all(e["changed"] is False and e["diff"] == 0.0 for e in scores)    # the fake screen did not change
