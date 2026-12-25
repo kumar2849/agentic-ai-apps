@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets and local settings: never commit
+.env
+*.local.json
+
+# Run output: traces, screenshots of your own desktop, recordings
+runs/
+*.wav
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

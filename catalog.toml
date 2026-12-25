@@ -1,0 +1,45 @@
+# The catalogue: one [[project]] per project. scripts/catalog.py validates it and writes the table in README.md.
+#   python scripts/catalog.py            rewrite the README table
+#   python scripts/catalog.py --check    fail if a project breaks the standard or the README is stale (CI)
+
+[[category]]
+id = "computer-use"
+title = "Computer use"
+summary = "Agents that see a screen and operate apps with the mouse and keyboard."
+
+[[category]]
+id = "voice"
+title = "Voice agents"
+summary = "Speech in, speech out, real time."
+
+[[category]]
+id = "rag"
+title = "Retrieval and memory"
+summary = "Agents that search, remember and cite."
+
+[[category]]
+id = "coding"
+title = "Coding agents"
+summary = "Agents that read, write, test and review code."
+
+[[category]]
+id = "multi-agent"
+title = "Multi-agent systems"
+summary = "Several agents with roles, handoffs and shared state."
+
+[[category]]
+id = "mcp"
+title = "MCP and tools"
+summary = "Model Context Protocol servers, clients and tool design."
+
+[[project]]
+id = "deskpilot"
+title = "DeskPilot"
+category = "computer-use"
+path = "projects/computer-use/deskpilot"
+summary = "Voice-and-screen desktop agent: accessibility tree + set-of-marks, line-streamed commands, safety gate, user override."
+level = "advanced"
+platforms = ["windows"]
+models = ["ollama", "nim", "openai-compatible"]
+tags = ["computer-use", "accessibility", "streaming", "voice", "safety"]
+added = "2026-12-25"

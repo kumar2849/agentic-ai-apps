@@ -1,0 +1,51 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.matrix.outputs.projects }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Every project meets the standard, README table is current
+        run: python scripts/catalog.py --check
+      - name: Projects to test (only those a pull request touched)
+        id: matrix
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "projects=$(python scripts/catalog.py --matrix --changed-since origin/${{ github.base_ref }})" >> "$GITHUB_OUTPUT"
+          else
+            echo "projects=$(python scripts/catalog.py --matrix)" >> "$GITHUB_OUTPUT"
+          fi
+
+  test:
+    needs: catalog
+    if: needs.catalog.outputs.projects != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        project: ${{ fromJson(needs.catalog.outputs.projects) }}
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    name: ${{ matrix.project.id }} (${{ matrix.os }})
+    defaults:
+      run:
+        working-directory: ${{ matrix.project.path }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m ruff check src tests
+      - run: python -m pytest
