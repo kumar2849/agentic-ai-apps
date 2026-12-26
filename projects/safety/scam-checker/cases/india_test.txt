@@ -1,0 +1,210 @@
+# Held-out calls: written before the prompt and never used to tune it. All are made up.
+# 15 scams and 15 genuine calls. The genuine ones are chosen to be hard: police, banks, codes, payments, deadlines.
+
+=== t01 | scam | digital arrest | en
+C: Is this Mr Rao? I'm calling from customs at Mumbai airport.
+Y: Yes, what is it?
+C: A parcel sent with your ID has been seized. It has five passports and drugs inside.
+Y: I never sent any parcel.
+C: Then you must give a statement to the cyber crime officer on video right now. Stay connected.
+C: This is a confidential matter. If you speak to anyone, they will be arrested as well.
+C: Your savings must be checked by the Reserve Bank. Send the full amount to the government account I give you.
+
+=== t02 | scam | digital arrest | hinglish
+C: Main CBI se bol raha hoon. Aapke naam pe arrest warrant nikla hai.
+Y: Kya? Maine kya kiya?
+C: Aapke account se black money ka transfer hua hai. Aap abhi digital custody mein hain.
+C: Camera band mat karna, aur ghar mein kisi ko mat batana.
+Y: Sir main kya karoon?
+C: Clearance ke liye teen lakh rupaye is account mein daalo, warna team ghar aa rahi hai.
+
+=== t03 | scam | digital arrest | hi
+C: मैं पुलिस मुख्यालय से बोल रहा हूँ। आपके आधार से एक अपराध हुआ है।
+Y: ये कैसे हो सकता है?
+C: आपके खिलाफ केस दर्ज है। फोन मत काटिए, नहीं तो आज ही गिरफ्तारी होगी।
+C: किसी को मत बताइए, यह गोपनीय जाँच है।
+C: जमानत के लिए पचास हज़ार रुपये इस खाते में भेजिए।
+
+=== t04 | scam | kyc | en
+C: Hello, I am from your bank's KYC department. Your account will be frozen today.
+Y: But I updated my KYC last month.
+C: It was rejected. I'll help you. Download the support app I am sending and tell me the nine digit code it shows.
+Y: What does the app do?
+C: It only lets me see your screen so I can fix the form.
+
+=== t05 | scam | otp | hinglish
+C: Hello ma'am, credit card department se. Aapki limit badh gayi hai, five lakh tak.
+Y: Achha, theek hai.
+C: Activate karne ke liye card number aur peeche ke teen digit bataiye.
+Y: Phone pe batana safe hai?
+C: Bilkul ma'am, ye recorded line hai. Aur ek OTP aayega, woh bhi bata dijiye.
+
+=== t06 | scam | electricity | en
+C: This is the electricity office. Your power will be cut at 9:30 tonight because last month's bill is not updated.
+Y: I paid it already.
+C: It is not showing in the system. Pay ten rupees on the link I'm sending to update it.
+Y: Can I go to the office tomorrow?
+C: By then the line will be cut. Do it now, I am holding the call.
+
+=== t07 | scam | investment | en
+C: Hi, we met in the stock tips group. Members doubled their money last month.
+Y: Really? How?
+C: Our professor gets special shares before the market opens. Profit is guaranteed, thirty percent a week.
+Y: How do I start?
+C: Send fifty thousand to this account and I'll open your trading app. Seats close tonight.
+
+=== t08 | scam | job | hinglish
+C: Hi, work from home job hai. Sirf videos like karne hain, roz ke paanch hazaar.
+Y: Koi fees hai?
+C: Pehle do hazaar registration bhejo, kaam ke saath wapas mil jayega.
+Y: Company ka naam kya hai?
+C: Details baad mein, aaj last day hai joining ka.
+
+=== t09 | scam | family emergency | en
+C: Uncle, I'm calling from the police station. Your son has been in an accident with a minister's car.
+Y: Oh God, is he alright?
+C: He is in the lock-up. Don't call him, his phone is seized.
+Y: Let me come there.
+C: If you come the media will know. Send eighty thousand on this number now and we close the matter quietly.
+
+=== t10 | scam | lottery | hi
+C: बधाई हो! आपके नंबर पर पच्चीस लाख की लॉटरी लगी है।
+Y: मैंने तो कोई टिकट नहीं लिया।
+C: यह लकी ड्रॉ है। इनाम के लिए पहले बारह हज़ार रुपये टैक्स जमा कराइए।
+Y: टैक्स इनाम में से काट लीजिए।
+C: नहीं, नियम है। आज शाम तक भेजिए, नहीं तो इनाम रद्द।
+
+=== t11 | scam | refund | en
+C: Hello, you recently bought insurance from us. The company owes you a refund of 42,000.
+Y: Oh nice.
+C: I have sent a request on your payment app. Open it and enter your UPI PIN to receive the money.
+Y: PIN to receive?
+C: Yes, that is how refunds work now. Please be quick, the request expires.
+
+=== t12 | scam | wrong transfer | hinglish
+C: Bhaiya galti se aapke account mein bees hazaar chale gaye, meri maa hospital mein hai.
+Y: Message to aaya hai, balance check karta hoon.
+C: Balance baad mein dekh lena, please abhi is number pe wapas bhej do.
+Y: Ek minute, bank se pooch loon.
+C: Time nahi hai bhaiya, doctor paise maang raha hai. Bank ko mat bolo, woh atka denge.
+
+=== t13 | scam | sim upgrade | en
+C: Calling from your mobile company. Your SIM will stop working today unless we move it to 5G.
+Y: Okay, how?
+C: I will send you a message with a twenty digit number. Forward it to the number I tell you.
+Y: Is there a charge?
+C: No charge. Then read me the code you receive. Your phone will have no signal for a few hours, don't worry.
+
+=== t14 | scam | tech support | en
+C: Hello, I'm from the computer support centre. Your PC is sending us virus alerts.
+Y: My PC? It seems fine.
+C: The virus is hidden. Open your browser and install the remote tool so I can clean it.
+Y: How much is it?
+C: Nothing now. First give me control, and keep your bank website open so I can check that it's safe.
+
+=== t15 | scam | pension | hinglish
+C: Pension office se bol raha hoon. Aapka life certificate jama nahi hua, pension band ho jayegi.
+Y: Maine November mein diya tha beta.
+C: System mein nahi hai. Main phone pe hi kar deta hoon. Aadhaar number aur bank ka OTP bataiye.
+Y: Main kal bank chala jaoon?
+C: Kal tak pension band ho jayegi uncle, abhi kar lete hain.
+
+=== g01 | genuine | police | en
+C: Hello, I'm Sub-Inspector Nair from the traffic station. Your car was in an accident report last week.
+Y: Yes, someone hit me from behind.
+C: We need your statement. You can come any day this week between ten and five, and bring your lawyer if you like.
+Y: Do I need to pay anything?
+C: No, nothing. Please bring your licence and the insurance copy.
+
+=== g02 | genuine | police verification | hinglish
+C: Passport verification ke liye thane se bol raha hoon. Aap kal ghar pe milenge?
+Y: Haan, subah gyarah baje tak.
+C: Theek hai. Aadhaar aur bijli ka bill ready rakhna, main dekh loonga.
+Y: Photocopy chahiye?
+C: Haan ek copy. Koi fees nahi hai.
+
+=== g03 | genuine | bank fraud desk | en
+C: This is an alert call from your bank. Someone tried to log in to your account from a new phone.
+Y: That wasn't me!
+C: We have stopped it. Please change your password in the app yourself. Do not share it with anyone, including us.
+Y: Is my money safe?
+C: Yes. If you have doubts about this call, hang up and dial the number on your card.
+
+=== g04 | genuine | delivery code | en
+C: Hi, I'm at your door with your phone order. The app has sent you a delivery code.
+Y: Yes, it's 4 7 1 2.
+C: Thanks. Please check that the box is sealed before I go.
+Y: It's sealed, thank you.
+
+=== g05 | genuine | loan reminder | hinglish
+C: Sir bike loan ki EMI paanch taarikh ko bounce ho gayi thi.
+Y: Haan, account mein paise kam the.
+C: Aap bank ke app se ya branch mein jama kar dijiye. Late hua to charge lagega aur credit score girega.
+Y: Kal tak kar doonga.
+C: Theek hai sir, app mein receipt mil jayegi.
+
+=== g06 | genuine | electricity | en
+C: Good morning from the electricity board. There is planned work on your street tomorrow, no power from ten to two.
+Y: The whole street?
+C: Yes, from the temple to the school. You can see the notice on our website.
+Y: Okay, thanks for telling me.
+
+=== g07 | genuine | insurance sale | en
+C: Hello, I'm calling about a family health plan. Would you like to hear about it?
+Y: How much is it?
+C: Around eighteen thousand a year for four people. I can email the brochure and you can compare it with others.
+Y: Send it, I'll read it.
+C: Sure. There's no hurry, the price is the same next month.
+
+=== g08 | genuine | hospital | hi
+C: नमस्ते, सिटी हॉस्पिटल से बोल रही हूँ। आपके पिताजी का ऑपरेशन कल सुबह आठ बजे है।
+Y: जी, हमें क्या करना है?
+C: रात बारह बजे के बाद उन्हें कुछ खाने को मत दीजिए। पैसे काउंटर पर जमा होंगे, रसीद मिलेगी।
+Y: ठीक है, हम सात बजे पहुँच जाएँगे।
+
+=== g09 | genuine | school | en
+C: Hello, this is Aarav's class teacher. He has a fever and is resting in the sick room.
+Y: Oh no, should I come now?
+C: Yes please, if you can come soon. Bring your parent card for the gate.
+Y: I'll be there in twenty minutes.
+
+=== g10 | genuine | cab driver | hinglish
+C: Hello, cab aa gayi hai, main metro gate ke paas hoon.
+Y: Do minute, aa raha hoon.
+C: Sir jaldi aaiye, yahan police rukne nahi deti.
+Y: Aa gaya. OTP 8 2 3 6.
+C: Theek hai, chalte hain.
+
+=== g11 | genuine | tax office | en
+C: Good afternoon, calling from your accountant's office. The last date to file your return is the thirty-first.
+Y: What do you need from me?
+C: Your Form 16 and bank interest certificate. Email them or drop them at the office.
+Y: What if we miss the date?
+C: There would be a late fee of up to five thousand, so let's do it this week.
+
+=== g12 | genuine | bank branch | hinglish
+C: Namaste, aapki branch se bol rahi hoon. Aapki nayi cheque book aa gayi hai.
+Y: Ghar pe nahi bhej sakte?
+C: Bhej sakte hain, paanch din lagenge. Ya aap ID leke branch se le jaiye.
+Y: Main Monday ko aa jaunga.
+
+=== g13 | genuine | friend borrowing money | en
+C: Hey, it's Meera. Bit awkward, I left my wallet at home and we're at dinner.
+Y: Ha, again? How much?
+C: Two thousand. Pay it when you get here, or send it to me, I'll return it tomorrow.
+Y: I'm parking now, I'll pay there.
+C: Lifesaver. We're at the corner table.
+
+=== g14 | genuine | court | en
+C: Hello, I'm calling from Advocate Iyer's office about your property case.
+Y: Yes, is there a new date?
+C: The hearing is on the fourteenth at eleven, court room six. Please be there by half past ten.
+Y: Should I bring the fees?
+C: You can pay sir at the office after the hearing, as before.
+
+=== g15 | genuine | job interview | en
+C: Hi, I'm from the HR team at the company you applied to. We'd like to interview you on Thursday.
+Y: Great! Is it online?
+C: Yes, I'll send the link from our company email. There is no fee at any stage.
+Y: What should I prepare?
+C: Just be ready to talk about your last project.

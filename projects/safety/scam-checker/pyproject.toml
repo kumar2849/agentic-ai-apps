@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scam-checker"
+version = "0.1.0"
+description = "Reads a call or message as it happens and warns when it follows a scam script, quoting the exact words that gave it away."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+keywords = ["scam-detection", "agents", "llm", "safety", "voice", "local-first"]
+dependencies = [
+  "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+voice = ["faster-whisper>=1.0", "sounddevice>=0.4.6", "numpy>=1.26"]
+dev = ["pytest>=8", "ruff>=0.6", "numpy>=1.26"]
+
+[project.scripts]
+scam-checker = "scam_checker.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scam_checker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

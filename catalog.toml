@@ -8,6 +8,11 @@ title = "Computer use"
 summary = "Agents that see a screen and operate apps with the mouse and keyboard."
 
 [[category]]
+id = "safety"
+title = "Everyday safety"
+summary = "Agents that warn people before they get hurt or lose money."
+
+[[category]]
 id = "voice"
 title = "Voice agents"
 summary = "Speech in, speech out, real time."
@@ -43,3 +48,15 @@ platforms = ["windows"]
 models = ["ollama", "nim", "openai-compatible"]
 tags = ["computer-use", "accessibility", "streaming", "voice", "safety"]
 added = "2026-12-25"
+
+[[project]]
+id = "scam-checker"
+title = "Scam Checker"
+category = "safety"
+path = "projects/safety/scam-checker"
+summary = "Reads a call or message as it happens and warns when it follows a scam script, quoting the exact words that gave it away."
+level = "intermediate"
+platforms = ["windows", "macos", "linux"]
+models = ["ollama", "nim", "openai-compatible"]
+tags = ["scam-detection", "voice", "structured-evidence", "local-first", "safety"]
+added = "2026-12-26"

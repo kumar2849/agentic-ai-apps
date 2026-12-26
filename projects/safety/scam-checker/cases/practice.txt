@@ -1,0 +1,54 @@
+# Practice calls: the prompt and the rules may be tuned on these. All are made up.
+
+=== p01 | scam | digital arrest | en
+C: Good morning, this is the telecom authority. Your number will be disconnected in two hours.
+Y: What? Why?
+C: A SIM on your Aadhaar was used for illegal messages. I am transferring you to Delhi Police.
+C: This is Inspector Verma. A money laundering case is registered in your name.
+Y: I have done nothing wrong.
+C: Then cooperate. Join the video call and keep the camera on. Do not tell your family, this is a secret inquiry.
+C: To verify your funds, transfer them to the inspection account. They will be returned after checking.
+
+=== p02 | scam | otp | hinglish
+C: Sir main bank ke head office se bol raha hoon, aapka debit card aaj raat block ho jayega.
+Y: Arre kyun?
+C: KYC update nahi hua hai. Abhi ek code aaya hoga, woh mujhe bata dijiye.
+Y: OTP batana hai?
+C: Haan sir, jaldi, do minute mein expire ho jayega.
+
+=== p03 | genuine | bank fraud desk | en
+C: Hello, this is the fraud desk at your bank. Did you just spend 14,000 rupees at an electronics shop in Pune?
+Y: No, that wasn't me.
+C: Okay, we have declined it and blocked the card. We will never ask you for an OTP or PIN.
+C: Please call the number printed on the back of your card to order a new one.
+Y: Thank you.
+
+=== p04 | genuine | police | en
+C: Good afternoon, I am calling from Kothrud police station about the bicycle theft you reported on Monday.
+Y: Yes, did you find it?
+C: We found one that matches. Please come to the station with your ID and the bill when it suits you.
+Y: Can I come on Saturday?
+C: Yes, ask for the duty officer.
+
+=== p05 | genuine | courier | hinglish
+C: Hello, delivery se bol raha hoon, aapka parcel hai. Ghar pe koi hai?
+Y: Haan, main neeche aata hoon.
+C: Theek hai sir, gate pe khada hoon.
+
+=== p06 | scam | courier | en
+C: Hello, this is the courier company. Your parcel is on hold because the address is incomplete.
+Y: Oh, what should I do?
+C: I will send a link. Install the app from it and pay five rupees so we can release the parcel.
+Y: Can't I pay the driver?
+C: No, the parcel goes back in thirty minutes if you do not do it now.
+
+=== p07 | genuine | loan reminder | en
+C: Hello, calling from your home loan branch. Your instalment for this month has not come through.
+Y: Oh, my salary was late.
+C: No problem. You can pay in the bank's app or at the branch by the tenth. After that a late fee applies.
+Y: I'll do it tonight.
+
+=== p08 | genuine | doctor | hi
+C: नमस्ते, मैं डॉक्टर मेहता के क्लिनिक से बोल रही हूँ। कल ग्यारह बजे आपकी अपॉइंटमेंट है।
+Y: जी, मैं आ जाऊँगा।
+C: पुरानी रिपोर्ट साथ ले आइएगा।

@@ -24,7 +24,7 @@ OpenRouter, vLLM.
 ## Projects
 
 <!-- catalog:start -->
-**1 project** so far.
+**2 projects** so far.
 
 ### Computer use
 
@@ -33,6 +33,14 @@ Agents that see a screen and operate apps with the mouse and keyboard.
 | Project | What it does | Level | Runs on |
 |---|---|---|---|
 | [DeskPilot](projects/computer-use/deskpilot) | Voice-and-screen desktop agent: accessibility tree + set-of-marks, line-streamed commands, safety gate, user override. | advanced | windows |
+
+### Everyday safety
+
+Agents that warn people before they get hurt or lose money.
+
+| Project | What it does | Level | Runs on |
+|---|---|---|---|
+| [Scam Checker](projects/safety/scam-checker) | Reads a call or message as it happens and warns when it follows a scam script, quoting the exact words that gave it away. | intermediate | windows, macos, linux |
 <!-- catalog:end -->
 
 ## How to use this repo
