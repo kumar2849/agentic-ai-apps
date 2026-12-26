@@ -1,0 +1,16 @@
+{
+ "method": "evidence",
+ "model": "gemma4:26b",
+ "scams": 15,
+ "caught": 14,
+ "genuine": 15,
+ "false_alarms": 0,
+ "careful_on_genuine": 1,
+ "precision": 1.0,
+ "recall": 0.933,
+ "before_or_at_first_demand": 14,
+ "median_alarm_position": 0.6,
+ "claims_thrown_out": 11,
+ "seconds_per_call": 5.22,
+ "turns_of_caller": 89
+}

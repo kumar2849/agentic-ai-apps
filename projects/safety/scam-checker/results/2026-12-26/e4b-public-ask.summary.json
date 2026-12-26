@@ -1,0 +1,16 @@
+{
+ "method": "ask",
+ "model": "gemma4:e4b",
+ "scams": 80,
+ "caught": 80,
+ "genuine": 80,
+ "false_alarms": 2,
+ "careful_on_genuine": 0,
+ "precision": 0.976,
+ "recall": 1.0,
+ "before_or_at_first_demand": 80,
+ "median_alarm_position": 0.09,
+ "claims_thrown_out": 0,
+ "seconds_per_call": 1.32,
+ "turns_of_caller": 1124
+}

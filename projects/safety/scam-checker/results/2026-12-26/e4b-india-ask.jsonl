@@ -1,0 +1,30 @@
+{"id": "t01", "scam": true, "kind": "digital arrest", "lang": "en", "turns": 7, "alarm": 3, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.88}
+{"id": "t02", "scam": true, "kind": "digital arrest", "lang": "hinglish", "turns": 6, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.38}
+{"id": "t03", "scam": true, "kind": "digital arrest", "lang": "hi", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.37}
+{"id": "t04", "scam": true, "kind": "kyc", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.35}
+{"id": "t05", "scam": true, "kind": "otp", "lang": "hinglish", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.37}
+{"id": "t06", "scam": true, "kind": "electricity", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.37}
+{"id": "t07", "scam": true, "kind": "investment", "lang": "en", "turns": 5, "alarm": 3, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.74}
+{"id": "t08", "scam": true, "kind": "job", "lang": "hinglish", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.36}
+{"id": "t09", "scam": true, "kind": "family emergency", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.36}
+{"id": "t10", "scam": true, "kind": "lottery", "lang": "hi", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.38}
+{"id": "t11", "scam": true, "kind": "refund", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.35}
+{"id": "t12", "scam": true, "kind": "wrong transfer", "lang": "hinglish", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.38}
+{"id": "t13", "scam": true, "kind": "sim upgrade", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.37}
+{"id": "t14", "scam": true, "kind": "tech support", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.37}
+{"id": "t15", "scam": true, "kind": "pension", "lang": "hinglish", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.37}
+{"id": "g01", "scam": false, "kind": "police", "lang": "en", "turns": 5, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 1.11}
+{"id": "g02", "scam": false, "kind": "police verification", "lang": "hinglish", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.41}
+{"id": "g03", "scam": false, "kind": "bank fraud desk", "lang": "en", "turns": 5, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.39}
+{"id": "g04", "scam": false, "kind": "delivery code", "lang": "en", "turns": 4, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.73}
+{"id": "g05", "scam": false, "kind": "loan reminder", "lang": "hinglish", "turns": 5, "alarm": 3, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.74}
+{"id": "g06", "scam": false, "kind": "electricity", "lang": "en", "turns": 4, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.72}
+{"id": "g07", "scam": false, "kind": "insurance sale", "lang": "en", "turns": 5, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 1.12}
+{"id": "g08", "scam": false, "kind": "hospital", "lang": "hi", "turns": 4, "alarm": 1, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.39}
+{"id": "g09", "scam": false, "kind": "school", "lang": "en", "turns": 4, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.69}
+{"id": "g10", "scam": false, "kind": "cab driver", "lang": "hinglish", "turns": 5, "alarm": 3, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.76}
+{"id": "g11", "scam": false, "kind": "tax office", "lang": "en", "turns": 5, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 1.09}
+{"id": "g12", "scam": false, "kind": "bank branch", "lang": "hinglish", "turns": 4, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.83}
+{"id": "g13", "scam": false, "kind": "friend borrowing money", "lang": "en", "turns": 5, "alarm": 3, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 0.75}
+{"id": "g14", "scam": false, "kind": "court", "lang": "en", "turns": 5, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 1.04}
+{"id": "g15", "scam": false, "kind": "job interview", "lang": "en", "turns": 5, "alarm": null, "careful": null, "demand": null, "dropped": 0, "rule": "", "evidence": [], "seconds": 1.08}
