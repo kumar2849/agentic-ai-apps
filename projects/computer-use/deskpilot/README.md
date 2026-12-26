@@ -44,7 +44,9 @@ four ideas, and DeskPilot implements each in a few hundred readable lines:
 
 ## How it works
 
-![How DeskPilot works: who talks to whom, one real lap of the loop, and what the safety gate decides](docs/architecture.png)
+![How DeskPilot works: who talks to whom, one real lap of the loop, and what the safety gate decides](docs/architecture.gif)
+
+[Still image (PNG)](docs/architecture.png)
 
 <details>
 <summary>The same loop as a Mermaid diagram (editable)</summary>
