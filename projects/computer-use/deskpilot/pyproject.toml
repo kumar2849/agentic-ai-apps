@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "deskpilot"
-version = "0.1.0"
+version = "0.2.0"
 description = "A voice-and-screen agent that operates your desktop: accessibility tree + set-of-marks, streamed line-by-line commands, a safety gate, and a user override."
 readme = "README.md"
 license = "Apache-2.0"
