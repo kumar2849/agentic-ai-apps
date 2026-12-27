@@ -7,10 +7,14 @@ from .github import GitHub, GitHubError
 
 def build(github: GitHub | None = None):
     try:
-        from mcp.server.fastmcp import FastMCP
+        import mcp.server as mcp
     except ImportError as e:
         raise RuntimeError('the agent tool needs one more package: pip install -e ".[agent]"') from e
-    server = FastMCP("repo-check")
+    if hasattr(mcp, "MCPServer"):       # mcp 2.x
+        server = mcp.MCPServer("repo-check")
+    else:                               # mcp 1.x
+        from mcp.server.fastmcp import FastMCP
+        server = FastMCP("repo-check")
     source = github or GitHub()
 
     @server.tool()
