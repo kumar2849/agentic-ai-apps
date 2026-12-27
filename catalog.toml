@@ -60,3 +60,15 @@ platforms = ["windows", "macos", "linux"]
 models = ["ollama", "nim", "openai-compatible"]
 tags = ["scam-detection", "voice", "structured-evidence", "local-first", "safety"]
 added = "2026-12-26"
+
+[[project]]
+id = "repo-check"
+title = "Repo Check"
+category = "safety"
+path = "projects/safety/repo-check"
+summary = "Checks a GitHub project before you or your coding agent install it, and shows the proof behind every warning."
+level = "intermediate"
+platforms = ["windows", "macos", "linux"]
+models = ["openai-compatible"]
+tags = []
+added = "2026-12-27"

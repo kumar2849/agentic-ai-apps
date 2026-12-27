@@ -24,7 +24,7 @@ OpenRouter, vLLM.
 ## Projects
 
 <!-- catalog:start -->
-**2 projects** so far.
+**3 projects** so far.
 
 ### Computer use
 
@@ -40,6 +40,7 @@ Agents that warn people before they get hurt or lose money.
 
 | Project | What it does | Level | Runs on |
 |---|---|---|---|
+| [Repo Check](projects/safety/repo-check) | Checks a GitHub project before you or your coding agent install it, and shows the proof behind every warning. | intermediate | windows, macos, linux |
 | [Scam Checker](projects/safety/scam-checker) | Reads a call or message as it happens and warns when it follows a scam script, quoting the exact words that gave it away. | intermediate | windows, macos, linux |
 <!-- catalog:end -->
 
