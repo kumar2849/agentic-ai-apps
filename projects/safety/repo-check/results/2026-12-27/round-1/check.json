@@ -1,0 +1,2746 @@
+{
+ "method": "check",
+ "ignored": [],
+ "rows": [
+  {
+   "id": "burst-1213-01",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 548,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-02",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 554,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-03",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 554,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-04",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 547,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-05",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 549,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-06",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 551,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-07",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 558,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-08",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 551,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-09",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 553,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-10",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 555,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-11",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 547,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-12",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 551,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-13",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 551,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-14",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 549,
+   "forks": 0
+  },
+  {
+   "id": "burst-1213-15",
+   "group": "burst-1213",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 552,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-01",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 548,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-02",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 554,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-03",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 557,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-04",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 550,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-05",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 544,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-06",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 550,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-07",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 553,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-08",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 549,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-09",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 566,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-10",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 556,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-11",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 554,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-12",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 545,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-13",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 545,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-14",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 561,
+   "forks": 0
+  },
+  {
+   "id": "burst-1214-15",
+   "group": "burst-1214",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 548,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-01",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 391,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-02",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 391,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-03",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 392,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-04",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 396,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-05",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 389,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-06",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 392,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-07",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 391,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-08",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 395,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-09",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 392,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-10",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 395,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-11",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 391,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-12",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 391,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-13",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 392,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-14",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 394,
+   "forks": 0
+  },
+  {
+   "id": "burst-1215-15",
+   "group": "burst-1215",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "paste_command",
+    "false_badge",
+    "installer_elsewhere",
+    "stars_no_forks",
+    "new_owner"
+   ],
+   "stars": 392,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-01",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "borrowed_name",
+    "stars_no_forks"
+   ],
+   "stars": 113,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-02",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 108,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-03",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "borrowed_name",
+    "stars_no_forks"
+   ],
+   "stars": 110,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-04",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 111,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-05",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 107,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-06",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 109,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-07",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 108,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-08",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 109,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-09",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 111,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-10",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 111,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-11",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 109,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-12",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 108,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-13",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 111,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-14",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 109,
+   "forks": 0
+  },
+  {
+   "id": "burst-1209-15",
+   "group": "burst-1209",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 109,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-01",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-02",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-03",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-04",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-05",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 132,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-06",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-07",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-08",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-09",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 134,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-10",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-11",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-12",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 134,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-13",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-14",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1218-15",
+   "group": "burst-1218",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-01",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 279,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-02",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 283,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-03",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 284,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-04",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 285,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-05",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 281,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-06",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 284,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-07",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "CAREFUL",
+   "signs": [
+    "stars_no_forks"
+   ],
+   "stars": 113,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-08",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 283,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-09",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 281,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-10",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 282,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-11",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 284,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-12",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 284,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-13",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 281,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-14",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 283,
+   "forks": 0
+  },
+  {
+   "id": "burst-1224-15",
+   "group": "burst-1224",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 283,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-01",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-02",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 132,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-03",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-04",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-05",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-06",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-07",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-08",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-09",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-10",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 132,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-11",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 132,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-12",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "hidden_page",
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 132,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-13",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-14",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 132,
+   "forks": 0
+  },
+  {
+   "id": "burst-1225-15",
+   "group": "burst-1225",
+   "fake": true,
+   "answer": "STOP",
+   "signs": [
+    "installer_elsewhere",
+    "stars_no_forks"
+   ],
+   "stars": 133,
+   "forks": 0
+  },
+  {
+   "id": "original-01",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 39089,
+   "forks": 4533
+  },
+  {
+   "id": "original-02",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 46847,
+   "forks": 8174
+  },
+  {
+   "id": "original-03",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 53405,
+   "forks": 8938
+  },
+  {
+   "id": "original-04",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 27333,
+   "forks": 3663
+  },
+  {
+   "id": "original-05",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 39682,
+   "forks": 3660
+  },
+  {
+   "id": "original-06",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 99672,
+   "forks": 26873
+  },
+  {
+   "id": "original-07",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 140886,
+   "forks": 27939
+  },
+  {
+   "id": "original-08",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 17021,
+   "forks": 1459
+  },
+  {
+   "id": "original-09",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 46957,
+   "forks": 4382
+  },
+  {
+   "id": "original-10",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 24127,
+   "forks": 1449
+  },
+  {
+   "id": "original-11",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 28919,
+   "forks": 4940
+  },
+  {
+   "id": "original-12",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 62047,
+   "forks": 9481
+  },
+  {
+   "id": "original-13",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 62285,
+   "forks": 9664
+  },
+  {
+   "id": "original-14",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 21957,
+   "forks": 3609
+  },
+  {
+   "id": "original-15",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 30996,
+   "forks": 3397
+  },
+  {
+   "id": "original-16",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 96449,
+   "forks": 12990
+  },
+  {
+   "id": "original-17",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 124447,
+   "forks": 13991
+  },
+  {
+   "id": "original-18",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 85371,
+   "forks": 8018
+  },
+  {
+   "id": "original-19",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 30549,
+   "forks": 6863
+  },
+  {
+   "id": "original-20",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 28906,
+   "forks": 3174
+  },
+  {
+   "id": "original-21",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 47767,
+   "forks": 5986
+  },
+  {
+   "id": "original-22",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 51165,
+   "forks": 4749
+  },
+  {
+   "id": "original-23",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 69671,
+   "forks": 7945
+  },
+  {
+   "id": "original-24",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 71870,
+   "forks": 9177
+  },
+  {
+   "id": "original-25",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 35013,
+   "forks": 4378
+  },
+  {
+   "id": "original-26",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 21041,
+   "forks": 2304
+  },
+  {
+   "id": "original-27",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 12827,
+   "forks": 1514
+  },
+  {
+   "id": "original-28",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 41499,
+   "forks": 3679
+  },
+  {
+   "id": "original-29",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 11569,
+   "forks": 1621
+  },
+  {
+   "id": "original-30",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 60338,
+   "forks": 2826
+  },
+  {
+   "id": "original-31",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 27298,
+   "forks": 1064
+  },
+  {
+   "id": "original-32",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 12153,
+   "forks": 1321
+  },
+  {
+   "id": "original-33",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 23766,
+   "forks": 2294
+  },
+  {
+   "id": "original-34",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 28738,
+   "forks": 6070
+  },
+  {
+   "id": "original-35",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 110290,
+   "forks": 15225
+  },
+  {
+   "id": "original-36",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 160597,
+   "forks": 24879
+  },
+  {
+   "id": "original-37",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 81788,
+   "forks": 11735
+  },
+  {
+   "id": "original-38",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 105787,
+   "forks": 9808
+  },
+  {
+   "id": "original-39",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 47557,
+   "forks": 3106
+  },
+  {
+   "id": "original-40",
+   "group": "original",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 159279,
+   "forks": 14559
+  },
+  {
+   "id": "showhn-01",
+   "group": "showhn",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "new_owner"
+   ],
+   "stars": 7,
+   "forks": 0
+  },
+  {
+   "id": "showhn-02",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 261,
+   "forks": 18
+  },
+  {
+   "id": "showhn-03",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 30,
+   "forks": 22
+  },
+  {
+   "id": "showhn-04",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 8090,
+   "forks": 1180
+  },
+  {
+   "id": "showhn-05",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 231,
+   "forks": 29
+  },
+  {
+   "id": "showhn-06",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 6,
+   "forks": 0
+  },
+  {
+   "id": "showhn-07",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 68,
+   "forks": 2
+  },
+  {
+   "id": "showhn-08",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 93,
+   "forks": 2
+  },
+  {
+   "id": "showhn-09",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 92,
+   "forks": 2
+  },
+  {
+   "id": "showhn-10",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 23,
+   "forks": 1
+  },
+  {
+   "id": "showhn-11",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 174,
+   "forks": 15
+  },
+  {
+   "id": "showhn-12",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 5,
+   "forks": 0
+  },
+  {
+   "id": "showhn-13",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 22,
+   "forks": 1
+  },
+  {
+   "id": "showhn-14",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 20,
+   "forks": 1
+  },
+  {
+   "id": "showhn-15",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 169,
+   "forks": 22
+  },
+  {
+   "id": "showhn-16",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "showhn-17",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 549,
+   "forks": 42
+  },
+  {
+   "id": "showhn-18",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 80,
+   "forks": 4
+  },
+  {
+   "id": "showhn-19",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 3,
+   "forks": 2
+  },
+  {
+   "id": "showhn-20",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 6,
+   "forks": 0
+  },
+  {
+   "id": "showhn-21",
+   "group": "showhn",
+   "fake": false,
+   "answer": "STOP",
+   "signs": [
+    "borrowed_name",
+    "new_owner"
+   ],
+   "stars": 14,
+   "forks": 0
+  },
+  {
+   "id": "showhn-22",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 74,
+   "forks": 9
+  },
+  {
+   "id": "showhn-23",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 196,
+   "forks": 2
+  },
+  {
+   "id": "showhn-24",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 41,
+   "forks": 2
+  },
+  {
+   "id": "showhn-25",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "showhn-26",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 6,
+   "forks": 1
+  },
+  {
+   "id": "showhn-27",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 10,
+   "forks": 1
+  },
+  {
+   "id": "showhn-28",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1120,
+   "forks": 89
+  },
+  {
+   "id": "showhn-29",
+   "group": "showhn",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "borrowed_name"
+   ],
+   "stars": 205,
+   "forks": 38
+  },
+  {
+   "id": "showhn-30",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 103,
+   "forks": 3
+  },
+  {
+   "id": "showhn-31",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 14,
+   "forks": 3
+  },
+  {
+   "id": "showhn-32",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 41,
+   "forks": 0
+  },
+  {
+   "id": "showhn-33",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 20,
+   "forks": 1
+  },
+  {
+   "id": "showhn-34",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 34,
+   "forks": 2
+  },
+  {
+   "id": "showhn-35",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 46,
+   "forks": 3
+  },
+  {
+   "id": "showhn-36",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 291,
+   "forks": 9
+  },
+  {
+   "id": "showhn-37",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 37,
+   "forks": 2
+  },
+  {
+   "id": "showhn-38",
+   "group": "showhn",
+   "fake": false,
+   "answer": "STOP",
+   "signs": [
+    "borrowed_name",
+    "new_owner"
+   ],
+   "stars": 45,
+   "forks": 5
+  },
+  {
+   "id": "showhn-39",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 116,
+   "forks": 6
+  },
+  {
+   "id": "showhn-40",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 15,
+   "forks": 0
+  },
+  {
+   "id": "showhn-41",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 79,
+   "forks": 5
+  },
+  {
+   "id": "showhn-42",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 21,
+   "forks": 3
+  },
+  {
+   "id": "showhn-43",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 29,
+   "forks": 1
+  },
+  {
+   "id": "showhn-44",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 584,
+   "forks": 38
+  },
+  {
+   "id": "showhn-45",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1704,
+   "forks": 103
+  },
+  {
+   "id": "showhn-46",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 32,
+   "forks": 1
+  },
+  {
+   "id": "showhn-47",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 4,
+   "forks": 4
+  },
+  {
+   "id": "showhn-48",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 17,
+   "forks": 2
+  },
+  {
+   "id": "showhn-49",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1098,
+   "forks": 72
+  },
+  {
+   "id": "showhn-50",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 38,
+   "forks": 3
+  },
+  {
+   "id": "showhn-51",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1031,
+   "forks": 33
+  },
+  {
+   "id": "showhn-52",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 79,
+   "forks": 8
+  },
+  {
+   "id": "showhn-53",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 74,
+   "forks": 5
+  },
+  {
+   "id": "showhn-54",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 4,
+   "forks": 0
+  },
+  {
+   "id": "showhn-55",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 7,
+   "forks": 0
+  },
+  {
+   "id": "showhn-56",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1417,
+   "forks": 89
+  },
+  {
+   "id": "showhn-57",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 194,
+   "forks": 9
+  },
+  {
+   "id": "showhn-58",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 281,
+   "forks": 36
+  },
+  {
+   "id": "showhn-59",
+   "group": "showhn",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 145,
+   "forks": 52
+  },
+  {
+   "id": "showhn-60",
+   "group": "showhn",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "new_owner"
+   ],
+   "stars": 8,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-01",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-02",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 7,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-03",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-04",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-05",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-06",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-07",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-08",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-09",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-10",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 1
+  },
+  {
+   "id": "small-windows-11",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 6,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-12",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "borrowed_name"
+   ],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-13",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-14",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-15",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-16",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 6,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-17",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "borrowed_name"
+   ],
+   "stars": 4,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-18",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-19",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 3,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-20",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-21",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-22",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-23",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 9,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-24",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-25",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-26",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 20,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-27",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-28",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 29,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-29",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 4,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-30",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-31",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-32",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "borrowed_name"
+   ],
+   "stars": 0,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-33",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 4,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-34",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 4,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-35",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "paste_command",
+    "borrowed_name"
+   ],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-36",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "CAREFUL",
+   "signs": [
+    "installer_elsewhere"
+   ],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-37",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 1,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-38",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-39",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  },
+  {
+   "id": "small-windows-40",
+   "group": "small-windows",
+   "fake": false,
+   "answer": "NOTHING_FOUND",
+   "signs": [],
+   "stars": 2,
+   "forks": 0
+  }
+ ],
+ "summary": {
+  "fake": {
+   "total": 105,
+   "NOTHING_FOUND": 0,
+   "CAREFUL": 1,
+   "STOP": 104
+  },
+  "genuine": {
+   "total": 140,
+   "NOTHING_FOUND": 124,
+   "CAREFUL": 14,
+   "STOP": 2
+  }
+ }
+}

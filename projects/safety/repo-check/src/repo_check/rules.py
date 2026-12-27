@@ -23,7 +23,7 @@ def judge(signs: set[str]) -> tuple[Level, str]:
         return Level.STOP, "a Windows app that is only offered through a page like this is how fake installers work"
     if signs & TRAP and len(signs & DOUBT) >= 2:
         return Level.STOP, "a risky page, from a project that gives no reason to trust it"
-    if "borrowed_name" in signs and signs & {"stars_no_forks", "new_owner"}:
+    if {"borrowed_name", "stars_no_forks"} <= signs:
         return Level.STOP, "it uses a known name without being that project"
     if {"installer_elsewhere", "stars_no_forks"} <= signs:
         return Level.STOP, "popular on paper, and its app is only offered somewhere else"

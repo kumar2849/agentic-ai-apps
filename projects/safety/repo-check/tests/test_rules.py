@@ -27,6 +27,8 @@ def test_the_two_known_families_are_stopped():
 def test_a_young_honest_project_is_not_stopped():
     assert judge({"new_owner", "stars_no_forks"})[0] is Level.CAREFUL
     assert judge({"paste_command", "new_owner"})[0] is Level.CAREFUL
+    # Test round 1: a new language called Ocelot and an editor called Quack were stopped for their names.
+    assert judge({"borrowed_name", "new_owner"})[0] is Level.CAREFUL
 
 
 def test_no_answer_says_safe():
