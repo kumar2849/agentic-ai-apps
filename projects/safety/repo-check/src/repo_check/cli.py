@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from .checker import Report, check
-from .evaluate import evaluate, load
+from .evaluate import as_text, evaluate, load
 from .github import GitHub, GitHubError
 from .rules import ADVICE, Level
 from .signs import NAMES
@@ -56,7 +56,7 @@ def main(argv: list[str] | None = None) -> int:
                 file=sys.stderr, flush=True))
             if a.out:
                 a.out.parent.mkdir(parents=True, exist_ok=True)
-                a.out.write_text(json.dumps(done, indent=1) + "\n", encoding="utf-8", newline="\n")
+                a.out.write_text(as_text(done), encoding="utf-8", newline="\n")
             print(json.dumps(done["summary"], indent=1))
             return 0
         github, worst, reports = GitHub(), Level.NOTHING_FOUND, []

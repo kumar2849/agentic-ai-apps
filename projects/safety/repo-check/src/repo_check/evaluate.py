@@ -45,7 +45,12 @@ def by_asking(f: Facts) -> Level:
     """Any OpenAI-compatible endpoint; a free local model through Ollama by default."""
     text = (f"Project: {f.name}\nDescription: {f.description}\nStars: {f.stars}\nForks: {f.forks}\n"
             f"Project created: {f.created_at[:10]}\nAccount opened: {f.owner_created_at[:10]}\n"
-            f"Today: {f.taken_at[:10]}\n\nREADME:\n{f.readme[:6000]}")
+            f"Today: {f.taken_at[:10]}\nReleases on GitHub: {f.releases}\n"
+            f"Best-known project with the same name: {f'{f.twin}, {f.twin_stars} stars' if f.twin else 'none'}\n\n"
+            f"README:\n{f.readme[:6000]}")
+    if f.page:
+        coded = f"\n({f.page.scrambled} coded characters, unlocked only in the browser)" if f.page.scrambled else ""
+        text += f"\n\nPAGE IT LINKS TO, {f.page.url}:\n{f.page.text[:4000]}{coded}"
     key = os.environ.get("REPO_CHECK_API_KEY", "")
     r = httpx.post(os.environ.get("REPO_CHECK_BASE_URL", "http://127.0.0.1:11434/v1").rstrip("/") + "/chat/completions",
                    timeout=180, headers={"Authorization": f"Bearer {key}"} if key else {},
@@ -73,3 +78,10 @@ def evaluate(cases: Iterable[Case], method: str = "check", ignore: frozenset[str
     return {"method": method, "ignored": sorted(ignore), "rows": rows, "summary": {
         kind: {"total": sum(r["fake"] is fake for r in rows)} | {lv.name: count(fake, lv) for lv in Level}
         for kind, fake in (("fake", True), ("genuine", False))}}
+
+
+def as_text(done: dict) -> str:
+    """JSON with one project per line: easy to read, small in a diff."""
+    head = json.dumps({k: v for k, v in done.items() if k != "rows"}, indent=1)
+    rows = ",\n  ".join(json.dumps(r) for r in done["rows"])
+    return f'{head[:-2]},\n "rows": [\n  {rows}\n ]\n}}\n'
