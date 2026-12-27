@@ -6,6 +6,8 @@
 No AI model, no download, nothing is run: it reads public facts and the page the project sends you to, and plain rules
 decide.
 
+![A fake Zoom download on GitHub, two ways to check it, and three questions anyone can ask](docs/fake-downloads.gif)
+
 ```text
 > repo-check check <a copy of LangChain>
   STOP: a Windows app that is only offered through a page like this is how fake installers work
@@ -37,8 +39,8 @@ That output is real, from 27 December 2026. Only the name of the copy is left ou
 
 While collecting trending projects, we found copies of well-known tools with hundreds of stars. In December 2026,
 GitHub's search showed about 2,500 projects from nine days that share one pattern: 100 stars or more, and not one fork.
-They carry names like Excel, Zoom, Photoshop, Canva, TeamViewer, LangChain and LiteLLM. We read 195 of them, picked at
-random. 194 offered a Windows app through a web page of their own, with no file on GitHub's release page.
+They carry names like Excel, Zoom, Photoshop, Canva, TeamViewer, LangChain and LiteLLM. Our check read 195 of them,
+picked at random. 194 offered a Windows app through a web page of their own, with no file on GitHub's release page.
 
 We did not run anything, so we do not know what these pages deliver. The security company Neo
 [counted at least 1,934 fake installer projects](https://neo.ai/blog/fake-ai-agent-skills-github-campaign) of this kind
