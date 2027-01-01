@@ -206,9 +206,9 @@ class _Reader(ast.NodeVisitor):
         elif name:
             self.here.calls.add(name)
         for given in [*node.args, *keywords.values()]:
-            if isinstance(given, (ast.Name, ast.Attribute)) and (tool := self.full(given)) and (power := _power(tool)):
-                if tool in P.CALLS or tool.split(".")[-1] in P.HANDED_OVER:
-                    self.add(power, tool, "", given)
+            tool = self.full(given) if isinstance(given, (ast.Name, ast.Attribute)) else ""
+            if _power(tool) and (tool in P.CALLS or tool.split(".")[-1] in P.HANDED_OVER):
+                self.add(_power(tool), tool, "", given)
         self.generic_visit(node)
 
 
