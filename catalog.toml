@@ -89,3 +89,15 @@ platforms = ["windows", "macos", "linux"]
 models = []
 tags = ["from-scratch", "llm", "numpy", "tokenizer", "attention", "learning"]
 added = "2027-01-01"
+
+[[project]]
+id = "ask-first"
+title = "Ask First"
+category = "coding"
+path = "projects/coding/ask-first"
+summary = "App permissions for AI-written Python: says which new powers a code change gains, before you accept it."
+level = "intermediate"
+platforms = ["windows", "macos", "linux"]
+models = []
+tags = ["claude-code", "hooks", "code-review", "static-analysis", "coding-agents", "safety"]
+added = "2027-01-01"

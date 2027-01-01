@@ -1,0 +1,9 @@
+aider         60 changes, asked   2, outside tests   1, median 33 ms
+black         60 changes, asked   1, outside tests   0, median 71 ms
+cli           60 changes, asked   7, outside tests   5, median 31 ms
+datasette     60 changes, asked   8, outside tests   1, median 64 ms
+flask         22 changes, asked   2, outside tests   2, median 69 ms
+httpx         60 changes, asked   4, outside tests   2, median 38 ms
+llm           60 changes, asked   5, outside tests   1, median 87 ms
+typer         48 changes, asked   5, outside tests   4, median 29 ms
+ALL          430 changes, asked  34, outside tests  16, median 43 ms

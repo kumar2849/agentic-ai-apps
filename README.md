@@ -24,7 +24,7 @@ OpenRouter, vLLM.
 ## Projects
 
 <!-- catalog:start -->
-**4 projects** so far.
+**5 projects** so far.
 
 ### Inside AI
 
@@ -50,6 +50,14 @@ Agents that warn people before they get hurt or lose money.
 |---|---|---|---|
 | [Repo Check](projects/safety/repo-check) | Checks a GitHub project before you or your coding agent install it, and shows the proof behind every warning. | intermediate | windows, macos, linux |
 | [Scam Checker](projects/safety/scam-checker) | Reads a call or message as it happens and warns when it follows a scam script, quoting the exact words that gave it away. | intermediate | windows, macos, linux |
+
+### Coding agents
+
+Agents that read, write, test and review code.
+
+| Project | What it does | Level | Runs on |
+|---|---|---|---|
+| [Ask First](projects/coding/ask-first) | App permissions for AI-written Python: says which new powers a code change gains, before you accept it. | intermediate | windows, macos, linux |
 <!-- catalog:end -->
 
 ## How to use this repo
