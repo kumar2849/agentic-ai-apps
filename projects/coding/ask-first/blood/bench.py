@@ -1,33 +1,84 @@
-import subprocess,time,re,statistics as s,sys
+"""Change one line in a big program: how long until the compiler says it is still fine? Blood against Rust.
+
+    python3 bench.py 50x20 200x55 500x110      files x functions in each file
+"""
+from __future__ import annotations
+
+import statistics
+import subprocess
+import sys
+import time
 from pathlib import Path
-def run(c,d):
-    t=time.perf_counter(); r=subprocess.run(c,cwd=d,capture_output=True,text=True); return time.perf_counter()-t,r
-def body(m,i,lang):
-    f="" if lang=="rust" else ""
-    call=f"step_{m}_{i-1}(a)" if i else "x"
-    sc=";" if lang=="rust" else ""
-    return (f"pub fn step_{m}_{i}(x: u64) -> u64 {{\n    let a = x / 3 + {i+1}{sc}\n    let b = a % 97 + {m+1}{sc}\n    let c = if b > 50 {{ a }} else {{ b }}{sc}\n"
-            f"    let d = {call}{sc}\n    let e = c / 2 + d / 2{sc}\n    if e > a {{ e - a }} else {{ a - e }}\n}}\n\n")
-def make(root,lang,mods,fns):
-    root=Path(root)
-    if lang=="rust":
-        subprocess.run(["cargo","new","-q","--vcs","none",str(root)],check=True)
-        for m in range(mods): (root/f"src/m{m}.rs").write_text("".join(body(m,i,lang) for i in range(fns)))
-        (root/"src/main.rs").write_text("".join(f"mod m{m};\n" for m in range(mods))+"fn main() {\n    let mut t: u64 = 0;\n"+"".join(f"    t = t / 2 + m{m}::step_{m}_{fns-1}({m});\n" for m in range(mods))+'    println!("{t}");\n}\n')
+
+CHECK = {"blood": ["blood", "check"], "rust": ["cargo", "check", "-q", "--offline"]}
+LINES_PER_FUNCTION = 9
+
+
+def function(file: int, number: int, end: str) -> str:
+    """One made-up function that calls the one before it. Rust ends its lines with ";", Blood does not."""
+    call = f"step_{file}_{number - 1}(a)" if number else "x"
+    return (
+        f"pub fn step_{file}_{number}(x: u64) -> u64 {{\n"
+        f"    let a = x / 3 + {number + 1}{end}\n"
+        f"    let b = a % 97 + {file + 1}{end}\n"
+        f"    let c = if b > 50 {{ a }} else {{ b }}{end}\n"
+        f"    let d = {call}{end}\n"
+        f"    let e = c / 2 + d / 2{end}\n"
+        "    if e > a { e - a } else { a - e }\n}\n\n"
+    )
+
+
+def make(language: str, files: int, functions: int) -> tuple[Path, Path]:
+    """Write the program. Returns its folder and the file we will change."""
+    name = f"p{language}{files}"
+    folder, last = Path.home() / name, functions - 1
+    if language == "rust":
+        subprocess.run(["cargo", "new", "-q", "--vcs", "none", str(folder)], check=True)
+        source, suffix, end, head = folder / "src", "rs", ";", ""
+        start = "".join(f"mod m{f};\n" for f in range(files)) + "fn main() {\n    let mut t: u64 = 0;\n"
+        calls = "".join(f"    t = t / 2 + m{f}::step_{f}_{last}({f});\n" for f in range(files))
+        finish = '    println!("{t}");\n}\n'
     else:
-        subprocess.run(["blood","new",str(root)],check=True,capture_output=True)
-        n=root.name
-        for m in range(mods): (root/f"m{m}.blood").write_text(f"namespace {n}.m{m}\n\n"+"".join(body(m,i,lang) for i in range(fns)))
-        (root/"main.blood").write_text(f"namespace {n}\n\npub fn main() needs {{ std.sys.Stdio }} fails {{ std.sys.IoError }} {{\n    let t: u64 = 0\n"+"".join(f"    t = t / 2 + {n}.m{m}.step_{m}_{fns-1}({m})\n" for m in range(mods))+'    std.sys.Stdio.write_out("${t}\\n")?\n}\n')
-    return root
-for mods,fns in [tuple(map(int,a.split('x'))) for a in sys.argv[1:]]:
-    lines=mods*fns*9
-    for lang,cmd,ext in (("blood",["blood","check"],"blood"),("rust",["cargo","check","-q","--offline"],"rs")):
-        d=make(f"/home/u/p{lang}{mods}",lang,mods,fns)
-        t0,r=run(cmd,d)
-        if r.returncode: print(lang,"FAILED",(r.stdout+r.stderr)[:900]); continue
-        f=d/(f"m{mods//2}.blood" if lang=="blood" else f"src/m{mods//2}.rs"); ts=[]; txt=f.read_text()
-        for k in range(7):
-            f.write_text(txt.replace(f"% 97 + {mods//2+1}",f"% {101+k} + {mods//2+1}",1)); t,r=run(cmd,d); assert r.returncode==0; ts.append(t)
-        f.write_text(txt.replace("-> u64 {\n    let a = x / 3 + 1","-> u64 {\n    let a = \"oops\" / 3 + 1",1)); t,r=run(cmd,d)
-        print(f"{lang} {lines} lines: first {t0:.2f}s, after one-line change median {s.median(ts):.3f}s ({min(ts):.3f}-{max(ts):.3f}), planted type error caught {r.returncode!=0}",flush=True)
+        subprocess.run(["blood", "new", str(folder)], check=True, capture_output=True)
+        source, suffix, end, head = folder, "blood", "", "namespace {name}.m{file}\n\n"
+        start = (f"namespace {name}\n\npub fn main() needs {{ std.sys.Stdio }} fails {{ std.sys.IoError }} {{\n"
+                 "    let t: u64 = 0\n")
+        calls = "".join(f"    t = t / 2 + {name}.m{f}.step_{f}_{last}({f})\n" for f in range(files))
+        finish = '    std.sys.Stdio.write_out("${t}\\n")?\n}\n'
+    for f in range(files):
+        text = "".join(function(f, n, end) for n in range(functions))
+        (source / f"m{f}.{suffix}").write_text(head.format(name=name, file=f) + text)
+    (source / f"main.{suffix}").write_text(start + calls + finish)
+    return folder, source / f"m{files // 2}.{suffix}"
+
+
+def check(language: str, folder: Path) -> tuple[float, bool]:
+    start = time.perf_counter()
+    done = subprocess.run(CHECK[language], cwd=folder, capture_output=True)
+    return time.perf_counter() - start, done.returncode == 0
+
+
+def main() -> None:
+    for size in sys.argv[1:] or ["50x20"]:
+        files, functions = map(int, size.split("x"))
+        for language in CHECK:
+            folder, target = make(language, files, functions)
+            first, fine = check(language, folder)
+            if not fine:
+                raise SystemExit(f"{language}: the made-up program does not pass its first check")
+            text, times = target.read_text(), []
+            for change in range(7):
+                target.write_text(text.replace("% 97", f"% {101 + change}", 1))
+                seconds, fine = check(language, folder)
+                assert fine
+                times.append(seconds)
+            target.write_text(text.replace("x / 3", '"oops" / 3', 1))
+            _, missed = check(language, folder)
+            print(f"{language:<6}{files * functions * LINES_PER_FUNCTION:>8,} lines: first check {first:.2f} s, "
+                  f"after a one-line change {statistics.median(times):.3f} s "
+                  f"({min(times):.3f} to {max(times):.3f}), planted error {'MISSED' if missed else 'found'}",
+                  flush=True)
+
+
+if __name__ == "__main__":
+    main()

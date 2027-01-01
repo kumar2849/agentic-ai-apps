@@ -22,7 +22,7 @@ promise (the types in its first line), the function that calls it is refused. A 
 | 99,000 | 0.51 s | 0.02 s |
 | 495,000 | 2.75 s | 0.05 s |
 
-Both found a planted type error every time. AMD Ryzen 9 9950X3D, 16 cores given to the container.
+A second run the same day gave 2.86 s and 0.03 s for the largest size. Both compilers found a planted type error every time. AMD Ryzen 9 9950X3D, 16 cores given to the container.
 
 **Read this before you quote it.** The program is simple, machine-made code in one Rust crate. Real Rust projects are split into crates,
 which makes checks faster. Blood calls itself early pre-alpha. This measures checking, not the speed of the finished program.
