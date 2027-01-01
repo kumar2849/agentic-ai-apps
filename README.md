@@ -24,7 +24,15 @@ OpenRouter, vLLM.
 ## Projects
 
 <!-- catalog:start -->
-**3 projects** so far.
+**4 projects** so far.
+
+### Inside AI
+
+Everyday AI, opened up: small, complete code you can read and watch while it works.
+
+| Project | What it does | Level | Runs on |
+|---|---|---|---|
+| [Press Enter](projects/inside-ai/press-enter) | Shows what happens after you press Enter in an AI chat: a real chat model in plain NumPy, every step visible. | beginner | windows, macos, linux |
 
 ### Computer use
 
@@ -61,6 +69,7 @@ Then read the project's README for its quick start, and its `BUILD_IT_YOURSELF.m
 
 | Track | Start with | Then |
 |---|---|---|
+| How AI chat works, from zero | [Press Enter](projects/inside-ai/press-enter) | its build guide, seven steps with a check each |
 | Agents that act on a computer | [DeskPilot](projects/computer-use/deskpilot) | its build guide, steps 4 (accessibility) and 9 (the loop) |
 
 New tracks are added as the projects they need land.

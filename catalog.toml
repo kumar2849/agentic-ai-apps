@@ -3,6 +3,11 @@
 #   python scripts/catalog.py --check    fail if a project breaks the standard or the README is stale (CI)
 
 [[category]]
+id = "inside-ai"
+title = "Inside AI"
+summary = "Everyday AI, opened up: small, complete code you can read and watch while it works."
+
+[[category]]
 id = "computer-use"
 title = "Computer use"
 summary = "Agents that see a screen and operate apps with the mouse and keyboard."
@@ -72,3 +77,15 @@ platforms = ["windows", "macos", "linux"]
 models = []
 tags = ["supply-chain", "github", "mcp", "coding-agents", "safety"]
 added = "2026-12-27"
+
+[[project]]
+id = "press-enter"
+title = "Press Enter"
+category = "inside-ai"
+path = "projects/inside-ai/press-enter"
+summary = "Shows what happens after you press Enter in an AI chat: a real chat model in plain NumPy, every step visible."
+level = "beginner"
+platforms = ["windows", "macos", "linux"]
+models = []
+tags = ["from-scratch", "llm", "numpy", "tokenizer", "attention", "learning"]
+added = "2027-01-01"
