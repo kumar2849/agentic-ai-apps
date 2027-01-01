@@ -60,7 +60,7 @@ Open `sky.html` and click any piece of the answer to see what else the model cou
 
 | Try | What you will notice |
 |---|---|
-| `press-enter "How many r's are in strawberry?"` | Our run said 4. Look at step 1: the word arrives as one number, 35199, without its letters. |
+| `press-enter "How many r's are in strawberry?"` | Our run said 4. Look at step 1: the word arrives as one number, 35199, without its letters. That is only part of the reason: spelled out as "s t r a w b e r r y", this small model still said 4. |
 | `press-enter "Why is the sky blue?" --temperature 1 --seed 1`, then `--seed 2` | Same model, same question, other words. This is one reason a chat rarely answers the same way twice. |
 | `"How are you today?"`, then the same in Hindi, `"आज आप कैसे हैं?"` | 5 pieces in English, 19 in Hindi. This model learned mostly from English text. |
 | `press-enter "What is the capital of France?" --page paris.html` | The first piece was only 32% sure, although the answer is right. It was unsure how to begin, not what to say. |
